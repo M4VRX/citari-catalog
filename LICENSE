@@ -11,8 +11,9 @@ URL, snapshot date, and upstream source URL are embedded in both its
 ------------------------------------
 Packs derived from Wikimedia Foundation projects—including Simple English
 Wikipedia (`en-wiki-top50k`), English Wikibooks (`en-wikibooks-guides`), English
-Wikiversity (`en-wikiversity-cs`), and future Wikimedia packs (such as English
-Wikipedia shards, Wikivoyage, Wiktionary, or Wikisource)—are licensed under the:
+Wikiversity (`en-wikiversity-cs`), English Wikivoyage (`en-wikivoyage-travel`),
+and future Wikimedia packs (such as sharded English Wikipedia, Wiktionary, or
+Wikisource)—are licensed under the:
 
   Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)
   Full legal text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
@@ -39,8 +40,6 @@ permissive licenses, as declared in each pack's `manifest.json` and `pack_meta`:
 
   - CC BY-SA 4.0 (e.g., Appropedia):
     https://creativecommons.org/licenses/by-sa/4.0/
-  - CC BY-SA 2.5 (e.g., MDN Web Docs):
-    https://creativecommons.org/licenses/by-sa/2.5/
   - CC BY 4.0:
     https://creativecommons.org/licenses/by/4.0/
   - CC0 1.0 Universal (Public Domain Dedication):
@@ -65,10 +64,11 @@ follows:
 
 4. CATALOG METADATA & REPOSITORY DOCUMENTATION
 ----------------------------------------------
-Original catalog metadata (`catalog.json`, `manifest.json`), signatures, and
-documentation in this repository are dedicated to the public domain under
-CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/), except
-where third-party attribution notices apply.
+Original catalog metadata (`catalog.json`, `manifest.json`) and documentation
+in this repository are dedicated to the public domain under CC0 1.0 Universal
+(https://creativecommons.org/publicdomain/zero/1.0/), except where third-party
+attribution notices apply. Pack contents remain under the license declared for
+each pack in its manifest and database metadata.
 
 5. TRADEMARKS & NON-AFFILIATION
 -------------------------------
