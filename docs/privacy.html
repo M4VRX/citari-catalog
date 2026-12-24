@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Citari Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+      color: #1f2328;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta-box { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    h1 { font-size: 1.85rem; margin-bottom: 0.4rem; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #d0d7de44; padding-bottom: 0.25rem; }
+    .meta-box {
+      background: #f6f8fa;
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin: 1rem 0 1.5rem;
+      font-size: 0.95rem;
+    }
+    code { background: #f6f8fa; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.9em; }
+    ul { padding-left: 1.35rem; }
+    li { margin-bottom: 0.5rem; }
+    a { color: #0969da; }
+  </style>
+</head>
+<body>
+  <h1>Citari Privacy Policy</h1>
+  <div class="meta-box">
+    <strong>Version 1 — Effective December 2026</strong><br>
+    App: Citari (<code>com.smgodhia.citari</code>)<br>
+    Online copy: <a href="https://m4vrx.github.io/citari-catalog/privacy.html">https://m4vrx.github.io/citari-catalog/privacy.html</a><br>
+    Privacy / PIPEDA Accountability Officer: <a href="mailto:ashagodhia.dev@gmail.com">ashagodhia.dev@gmail.com</a><br>
+    General Legal Contact: <a href="mailto:ashagodhia.dev@gmail.com">ashagodhia.dev@gmail.com</a><br>
+    Publisher: Asha Godhia (Individual Developer residing in Ontario, Canada)
+  </div>
+
+  <h2>1. Overview &amp; Privacy-by-Design Commitment</h2>
+  <p>Citari is an offline-first Android application designed around strict data minimization.</p>
+  <ul>
+    <li><strong>No User Accounts:</strong> You do not create an account, sign in, or provide your name or email address to use Citari.</li>
+    <li><strong>100% On-Device AI &amp; Search:</strong> Local language models, embeddings, retrieval-augmented generation (RAG), encyclopedia search, chat histories, and attachments are processed strictly on your device.</li>
+    <li><strong>Zero First-Party Backend:</strong> Citari operates no first-party server storing your prompts, AI responses, chats, attachments, voice clips, or browsing history.</li>
+    <li><strong>Zero Ads &amp; Zero Ad Tracking:</strong> Citari contains no advertising SDKs and does not request the Android Advertising ID (<code>AD_ID</code>).</li>
+  </ul>
+
+  <h2>2. Accountability &amp; PIPEDA Privacy Rights (Canada)</h2>
+  <p>Because the publisher resides in Ontario, Canada, Canada's federal Personal Information Protection and Electronic Documents Act (PIPEDA) applies.</p>
+  <ul>
+    <li><strong>Designated Privacy / Accountability Officer:</strong> Asha Godhia, Citari Publisher (Ontario, Canada) — contactable at <a href="mailto:ashagodhia.dev@gmail.com">ashagodhia.dev@gmail.com</a>.</li>
+    <li><strong>Access &amp; Correction (PIPEDA Principle 9):</strong> If you ever correspond with us directly (for example, by email), you may request access to or correction of any personal information we hold about you, and we will respond within thirty (30) days.</li>
+    <li><strong>Right to Complain (PIPEDA Principle 10):</strong> You have the right to raise privacy concerns with us directly at <a href="mailto:ashagodhia.dev@gmail.com">ashagodhia.dev@gmail.com</a> and to submit a complaint to the Office of the Privacy Commissioner of Canada (<a href="https://www.priv.gc.ca/">https://www.priv.gc.ca/</a>).</li>
+  </ul>
+
+  <h2>3. On-Device User Uploads, Chats &amp; Microphone (RECORD_AUDIO)</h2>
+  <ul>
+    <li><strong>Attachments (PDF, Images, Text, Audio):</strong> Any document, photo, text file, or audio file you attach or import is copied to app-private storage (<code>attachments/</code>, <code>custom_packs/</code>, <code>voice_clips/</code>) and processed locally on your device. Nothing is uploaded to Citari servers. You are solely responsible for ensuring you have the legal right to import or process any file you attach (see <a href="./terms.html">Terms of Use, Section 4</a>).</li>
+    <li><strong>Microphone Permission (<code>RECORD_AUDIO</code>):</strong> Citari requests <code>android.permission.RECORD_AUDIO</code> solely when you actively choose to record a voice clip or start offline Voice Mode. Audio is processed locally on-device for speech-to-text, stored only in app-private storage (<code>voice_clips/</code>), and is never transmitted off your device.</li>
+    <li><strong>Cloud Backup Exclusion:</strong> Sensitive app-private directories (<code>models/</code>, <code>packs/</code>, <code>custom_packs/</code>, <code>custom_keys/</code>, <code>attachments/</code>, <code>voice_clips/</code>, <code>chats/</code>, <code>flagged_outputs.json</code>, <code>catalog/</code>, and local entitlement stores) are explicitly excluded from Android Auto Backup and device-to-device transfers in <code>data_extraction_rules.xml</code> and <code>backup_rules.xml</code>.</li>
+  </ul>
+
+  <h2>4. Third-Party Network Requests, Google Play Billing &amp; Cross-Border Transfers</h2>
+  <p>When you actively download models/packs or use Google Play Billing, your device connects directly to third-party infrastructure providers:</p>
+  <ul>
+    <li><strong>Cloudflare (R2 CDN):</strong> Serves signed catalogs and downloadable knowledge packs when configured. Optional R2 Data Access Logs and Logpush are kept disabled by Citari so we do not retain your IP logs. Standard HTTPS transport metadata (IP address, timestamp, HTTP/TLS headers) is processed by Cloudflare under its privacy policy (<a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>).</li>
+    <li><strong>Hugging Face:</strong> Hosts open-weight GGUF models, projectors, and mirror catalog/pack files (<a href="https://huggingface.co/privacy">https://huggingface.co/privacy</a>).</li>
+    <li><strong>GitHub Releases:</strong> Serves tertiary mirror catalog/pack downloads (<a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement">https://docs.github.com/site-policy/privacy-policies/github-privacy-statement</a>).</li>
+    <li><strong>No Device Identifiers in Downloads:</strong> Citari sends zero Android IDs, Advertising IDs, or unique install UUIDs in CDN download headers.</li>
+    <li><strong>Google Play Billing (In-App Purchases):</strong> Citari embeds the official Google Play Billing SDK to process one-time purchases and restore entitlements. The Play Billing SDK communicates with Google Play Services over encrypted HTTPS/TLS and collects "App info and performance → Diagnostics" (required SDK integrity/diagnostic telemetry) and, when you purchase, "Financial info → Purchase history" (to verify and restore entitlements).</li>
+    <li><strong>Cross-Border Transfers (PIPEDA Principles 1 &amp; 8):</strong> The third-party providers listed above (Cloudflare, Hugging Face, GitHub, and Google) may process network metadata or billing telemetry outside Canada, including in the United States and other jurisdictions, where such data may be subject to lawful access under local laws.</li>
+  </ul>
+
+  <h2>5. Local-Only Diagnostics &amp; AI Output Reports</h2>
+  <ul>
+    <li><strong>Beta Performance Diagnostics:</strong> If you enable optional diagnostics logging, technical metrics (no chat prompts, AI outputs, or uploaded filenames) are written strictly locally to <code>cacheDir/diagnostics/perf_log.jsonl</code>. Data leaves your device ONLY if you explicitly initiate the Android Share Sheet.</li>
+    <li><strong>AI Output Flagging / Reporting:</strong> Tapping "Hide &amp; Save Locally" stores flagged message metadata strictly on your device in <code>flagged_outputs.json</code>. Sending an email report to <a href="mailto:ashagodhia.dev@gmail.com">ashagodhia.dev@gmail.com</a> is entirely optional and initiated only by you via your email app.</li>
+  </ul>
+
+  <h2>6. Children's Privacy &amp; 18+ Age Floor (COPPA 2026 Amended Rule)</h2>
+  <p>Citari is directed exclusively to adults aged 18 years and older (matching Google Play Target Audience 18+). Citari is not intended for children under 13 (or under 16 in the EEA/UK) and does not knowingly collect personal information—including voice, audio, or biometric identifiers—from children. If you believe a minor has sent personal information to us by email, contact <a href="mailto:ashagodhia.dev@gmail.com">ashagodhia.dev@gmail.com</a> so we can promptly delete it.</p>
+
+  <h2>7. Retention &amp; Deletion</h2>
+  <p>Because Citari has no user accounts and no server-side database, all local chats, attachments, voice clips, downloads, and flags remain on your device until you delete them in-app, use Android Settings → Apps → Citari → Storage → Clear Storage, or uninstall Citari. Any voluntary support email you send to us is retained only as long as necessary to resolve your request or comply with legal obligations.</p>
+
+  <h2>8. Changes to This Privacy Policy</h2>
+  <p>We may update this Privacy Policy to reflect app updates or legal requirements. The latest version is always available at <a href="https://m4vrx.github.io/citari-catalog/privacy.html">https://m4vrx.github.io/citari-catalog/privacy.html</a> and bundled offline inside Citari under Licenses &amp; Legal. For questions or privacy requests, contact <a href="mailto:ashagodhia.dev@gmail.com">ashagodhia.dev@gmail.com</a>.</p>
+
+  <p style="margin-top:2rem;"><a href="./index.html">← Back to Citari Legal Index</a> · <a href="./terms.html">Terms of Use (EULA)</a></p>
+</body>
+</html>
